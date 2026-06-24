@@ -126,7 +126,7 @@ primitive-types = "0.13.1"
 proptest = "1.6.0"
 quickcheck = "1.0.3"
 quickcheck_macros = "1.0.0"
-rand = "0.9.1"
+rand = "0.10.0"
 rand08 = { package = "rand", version = "0.8" }
 rayon = "1.10.0"
 reqwest = "0.12.23"
